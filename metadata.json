@@ -1,0 +1,5 @@
+{
+  "name": "FitForge - Personal AI Trainer",
+  "description": "A sophisticated gym workout generator that uses Gemini AI to create personalized training routines based on your specific goals, fitness level, and available equipment.",
+  "requestFramePermissions": []
+}
